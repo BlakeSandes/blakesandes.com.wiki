@@ -1,5 +1,5 @@
 Welcome to the blakesandes.com wiki!
 
-![Lantern](builds/development/images/tribes.jpg)
+![Lantern](blakesandes.com/builds/development/images/tribes.jpg)
 
 [Test Page](Test Page)
