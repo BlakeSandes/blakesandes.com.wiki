@@ -1,2 +1,2 @@
 Welcome to the blakesandes.com wiki!
-[tests](Tests)
+[tests](Test Page)
